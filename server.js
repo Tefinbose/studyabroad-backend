@@ -18,7 +18,13 @@ connectDB();
 
 
 // Middleware
-app.use(cors());
+app.use(
+  cors({
+    origin: "https://studyabroad-frontend-neon.vercel.app",
+    methods: ["GET", "POST", "PUT", "DELETE", "PATCH"],
+    allowedHeaders: ["Content-Type", "Authorization"],
+  })
+);
 
 app.use(express.json());
 
