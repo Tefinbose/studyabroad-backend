@@ -20,7 +20,7 @@ connectDB();
 // Middleware
 app.use(
   cors({
-    origin: "https://studyabroad-frontend-neon.vercel.app",
+    origin: "https://studyabroad-frontend-git-main-tefin-boses-projects.vercel.app",
     methods: ["GET", "POST", "PUT", "DELETE", "PATCH"],
     allowedHeaders: ["Content-Type", "Authorization"],
   })
